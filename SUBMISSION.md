@@ -1,9 +1,12 @@
 # Submission Header: Problem 2 – Illiquid Asset Valuation & Uncertainty Calibration
 
 Candidate Name: Sreelakshmi A
+
 Institution & Roll Identifier: VIT Bhopal University | 23BAI11083
 GitHub Repository Link: https://github.com/SREELAKSHMI079/yubi-challenge-bond-valuation
+
 Target Commit Hash: see SHA in submission message
+
 
 ## 1. Problem Definition
 Most corporate bonds trade rarely. A last price may be months old, so a valuation needs both a number and an honest statement of how wrong it may be. Output: price, 80/90% interval for the next trade price, grade and evidence.
